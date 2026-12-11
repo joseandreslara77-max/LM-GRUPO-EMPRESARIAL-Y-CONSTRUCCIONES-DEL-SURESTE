@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LM GRUPO EMPRESARIAL Y CONSTRUCCIONES DEL SURESTE | Ingeniería Civil e Infraestructura</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter y Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para iconografía industrial y de construcción -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1D3557',
+                            900: '#0F2342',
+                            950: '#081426',
+                        },
+                        gold: {
+                            300: '#F3D27A',
+                            400: '#E5BE56',
+                            500: '#D4AF37',
+                            600: '#B59020',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-navy-900 antialiased selection:bg-gold-500 selection:text-navy-950">
+
+    <!-- =====================================================================
+         1. BARRA DE NAVEGACIÓN FIJA (AZUL, BLANCO Y DORADO)
+    ====================================================================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-navy-900/95 backdrop-blur-md border-b border-gold-500/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logotipo Corporativo -->
+                <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-11 h-11 rounded-lg bg-gold-500 flex items-center justify-center text-navy-950 font-display font-extrabold text-xl shadow-md group-hover:bg-gold-400 transition-colors shrink-0">
+                        LM
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-display font-extrabold text-white text-sm sm:text-base leading-tight tracking-tight">
+                            LM GRUPO EMPRESARIAL
+                        </span>
+                        <span class="text-[10px] sm:text-xs font-semibold text-gold-400 tracking-wider uppercase">
+                            Y CONSTRUCCIONES DEL SURESTE
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Enlaces de Navegación Escritorio -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="#inicio" class="text-sm font-medium text-white hover:text-gold-400 transition-colors">Inicio</a>
+                    <a href="#nosotros" class="text-sm font-medium text-white hover:text-gold-400 transition-colors">Nosotros</a>
+                    <a href="#servicios" class="text-sm font-medium text-white hover:text-gold-400 transition-colors">Servicios</a>
+                    <a href="#respaldo" class="text-sm font-medium text-white hover:text-gold-400 transition-colors">Respaldo</a>
+                    <a href="#contacto" class="text-sm font-medium text-white hover:text-gold-400 transition-colors">Contacto</a>
+                </nav>
+
+                <!-- Botón Principal de Contacto y Menú Móvil -->
+                <div class="flex items-center gap-3">
+                    <a href="#contacto" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm transition-all shadow-md">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <span>Contacto</span>
+                    </a>
+
+                    <!-- Botón Hamburguesa Móvil -->
+                    <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-lg text-white hover:text-gold-400 hover:bg-navy-800 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-b border-gold-500/30 px-4 pt-2 pb-6 space-y-2">
+            <a href="#inicio" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-white hover:bg-navy-800 hover:text-gold-400">Inicio</a>
+            <a href="#nosotros" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-white hover:bg-navy-800 hover:text-gold-400">Nosotros</a>
+            <a href="#servicios" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-white hover:bg-navy-800 hover:text-gold-400">Servicios</a>
+            <a href="#respaldo" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-white hover:bg-navy-800 hover:text-gold-400">Respaldo</a>
+            <a href="#contacto" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-white hover:bg-navy-800 hover:text-gold-400">Contacto</a>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. HERO SECTION (INGENIERÍA CIVIL, TERRACERÍAS Y MAQUINARIA PESADA)
+    ====================================================================== -->
+    <section id="inicio" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-navy-950">
+        <!-- Imagen de fondo con capa azul profunda -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80" 
+                 alt="Ingeniería civil, pavimentación vial y maquinaria pesada" 
+                 onerror="this.src='https://placehold.co/1920x1080/0F2342/D4AF37?text=LM+GRUPO+EMPRESARIAL+Y+CONSTRUCCIONES+DEL+SURESTE'"
+                 class="w-full h-full object-cover object-center opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-900/90 to-navy-950/70"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-navy-950/60"></div>
+        </div>
+
+        <!-- Patrón técnico sutil en dorado -->
+        <div class="absolute inset-0 z-0 opacity-10" style="background-image: radial-gradient(#D4AF37 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+            <div class="max-w-3xl">
+                <!-- Etiqueta de ubicación -->
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-gold-500/50 text-gold-300 text-xs sm:text-sm font-semibold mb-6">
+                    <i class="fa-solid fa-location-dot text-gold-400"></i>
+                    <span>Huimanguillo, Tabasco &bull; Cobertura en el Sureste de México</span>
+                </div>
+
+                <!-- Título Principal -->
+                <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl text-white leading-tight tracking-tight mb-6">
+                    Ingeniería civil, terracerías e infraestructura vial con <span class="text-gold-400">solidez y precisión</span>
+                </h1>
+
+                <!-- Subtítulo -->
+                <p class="text-base sm:text-lg lg:text-xl text-white/85 leading-relaxed mb-8 max-w-2xl">
+                    <strong class="text-white font-semibold">LM GRUPO EMPRESARIAL Y CONSTRUCCIONES DEL SURESTE</strong> desarrolla proyectos de movimiento de tierras, pavimentación, caminos, obra civil y operación de maquinaria pesada en Huimanguillo, Tabasco y el sureste mexicano.
+                </p>
+
+                <!-- Botones hacia Servicios y Contacto -->
+                <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                    <a href="#servicios" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-base transition-all shadow-lg">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                        <span>Ver Servicios</span>
+                    </a>
+                    <a href="#contacto" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-white hover:bg-gold-300 text-navy-950 font-bold text-base transition-all shadow-lg">
+                        <span>Contacto</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Indicadores Rápidos -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 pt-8 border-t border-gold-500/25">
+                    <div>
+                        <p class="font-display font-extrabold text-2xl sm:text-3xl text-gold-400">SSOMA</p>
+                        <p class="text-xs sm:text-sm text-white/75 mt-1">Seguridad industrial y cuidado ambiental</p>
+                    </div>
+                    <div>
+                        <p class="font-display font-extrabold text-2xl sm:text-3xl text-white">Flota Propia</p>
+                        <p class="text-xs sm:text-sm text-white/75 mt-1">Maquinaria pesada y equipo en campo</p>
+                    </div>
+                    <div class="col-span-2 sm:col-span-1">
+                        <p class="font-display font-extrabold text-2xl sm:text-3xl text-gold-400">Sureste MX</p>
+                        <p class="text-xs sm:text-sm text-white/75 mt-1">Base en Huimanguillo, Tabasco</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. SECCIÓN NOSOTROS (ENFOQUE TÉCNICO, SSOMA Y OPERACIÓN REGIONAL)
+    ====================================================================== -->
+    <section id="nosotros" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                
+                <!-- Columna Visual -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-gold-500/30">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80" 
+                             alt="Supervisión técnica de obra civil en Tabasco"
+                             onerror="this.src='https://placehold.co/800x600/0F2342/FFFFFF?text=Ingenieria+y+Operacion+Regional'"
+                             class="w-full h-[380px] sm:h-[460px] object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-900/20 to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 text-white">
+                            <span class="inline-block px-3 py-1 rounded-md bg-gold-500 text-navy-950 text-xs font-extrabold uppercase tracking-wider mb-2">
+                                Huimanguillo, Tabasco
+                            </span>
+                            <p class="font-display font-bold text-lg sm:text-xl">
+                                Respuesta técnica y operativa en todo el sureste mexicano.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta Flotante SSOMA -->
+                    <div class="hidden sm:flex items-center gap-4 bg-navy-900 text-white p-5 rounded-2xl shadow-xl border border-gold-500/40 max-w-xs -mt-12 ml-auto mr-6 relative z-10">
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/20 border border-gold-500/50 flex items-center justify-center text-gold-400 shrink-0">
+                            <i class="fa-solid fa-shield-halved text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="font-display font-bold text-sm text-gold-300">Cumplimiento SSOMA</p>
+                            <p class="text-xs text-white/80 mt-0.5">Seguridad, salud ocupacional y control ambiental en cada frente.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna de Contenido -->
+                <div class="lg:col-span-6">
+                    <div class="inline-flex items-center gap-2 text-gold-600 font-bold text-sm uppercase tracking-wider mb-3">
+                        <span class="w-8 h-0.5 bg-gold-500"></span>
+                        <span>Nosotros</span>
+                    </div>
+                    
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 leading-tight mb-6">
+                        Enfoque técnico, seguridad SSOMA y presencia regional en el sureste
+                    </h2>
+
+                    <p class="text-navy-900/85 text-base sm:text-lg leading-relaxed mb-5">
+                        En <strong class="text-navy-900">LM GRUPO EMPRESARIAL Y CONSTRUCCIONES DEL SURESTE</strong> integramos planeación técnica, supervisión de campo y flota de maquinaria para ejecutar obras civiles y viales con altos niveles de confiabilidad.
+                    </p>
+
+                    <p class="text-navy-900/80 text-base leading-relaxed mb-8">
+                        Nuestra base en <strong class="text-navy-900">Huimanguillo, Tabasco</strong> nos permite atender con agilidad proyectos en la región de la Chontalpa y en distintos puntos del sureste mexicano, adaptando cada proceso constructivo a las condiciones de suelo y clima de la zona.
+                    </p>
+
+                    <!-- Pilares Corporativos -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-xl bg-white border border-navy-900/15 shadow-sm flex items-start gap-3.5">
+                            <div class="w-9 h-9 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-compass-drafting"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-sm">Enfoque Técnico</h3>
+                                <p class="text-xs text-navy-900/75 mt-1">Control topográfico, compactación verificada y apego a especificaciones de obra.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-white border border-navy-900/15 shadow-sm flex items-start gap-3.5">
+                            <div class="w-9 h-9 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-helmet-safety"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-sm">Seguridad Industrial SSOMA</h3>
+                                <p class="text-xs text-navy-900/75 mt-1">Protocolos preventivos, equipo de protección y operación responsable en sitio.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. CATÁLOGO FILTRABLE DE SERVICIOS (SIN BOTONES DE COTIZACIÓN)
+    ====================================================================== -->
+    <section id="servicios" class="py-20 lg:py-28 bg-navy-900/5 border-y border-navy-900/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado de Sección -->
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <div class="inline-flex items-center gap-2 text-gold-600 font-bold text-sm uppercase tracking-wider mb-3">
+                    <span class="w-6 h-0.5 bg-gold-500"></span>
+                    <span>Catálogo de Servicios</span>
+                    <span class="w-6 h-0.5 bg-gold-500"></span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mb-4">
+                    Especialidades en Infraestructura y Construcción
+                </h2>
+                <p class="text-navy-900/80 text-base sm:text-lg">
+                    Filtra nuestras áreas de operación para conocer el alcance de nuestros servicios en el sureste de México.
+                </p>
+            </div>
+
+            <!-- Filtros Interactivos de Servicios -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10" role="tablist">
+                <button type="button" data-filter="all" class="service-filter-btn active px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-navy-900 text-white shadow-md">
+                    Todos
+                </button>
+                <button type="button" data-filter="terracerias-caminos" class="service-filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-navy-900 hover:bg-gold-300/30 border border-navy-900/15">
+                    Terracerías y Caminos
+                </button>
+                <button type="button" data-filter="maquinaria-pesada" class="service-filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-navy-900 hover:bg-gold-300/30 border border-navy-900/15">
+                    Maquinaria Pesada
+                </button>
+                <button type="button" data-filter="obra-civil" class="service-filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-navy-900 hover:bg-gold-300/30 border border-navy-900/15">
+                    Obra Civil
+                </button>
+            </div>
+
+            <!-- Grid de Tarjetas Limpias y Detalladas -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="services-grid">
+
+                <!-- Tarjeta 1: Terracerías y Movimiento de Tierras -->
+                <article data-category="terracerias-caminos" class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-navy-900/10 flex flex-col">
+                    <div class="relative h-52 overflow-hidden bg-navy-900">
+                        <img src="https://images.unsplash.com/photo-1580901368919-7738efb0f87e?auto=format&fit=crop&w=900&q=80" 
+                             alt="Terracerías y movimiento de tierras"
+                             onerror="this.src='https://placehold.co/800x450/0F2342/D4AF37?text=Terracerias'"
+                             class="w-full h-full object-cover opacity-90">
+                        <div class="absolute top-4 left-4 w-11 h-11 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center shadow-md">
+                            <i class="fa-solid fa-mountain text-lg"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-7 flex-1 flex flex-col">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-600 mb-1.5">Terracerías y Caminos</span>
+                        <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
+                            Terracerías y Preparación de Terrenos
+                        </h3>
+                        <p class="text-navy-900/75 text-sm leading-relaxed mb-5">
+                            Ejecución de cortes, terraplenes, despalme, conformación de plataformas y compactación controlada para proyectos industriales y viales.
+                        </p>
+                        <ul class="space-y-2 text-sm text-navy-900/85 mt-auto pt-4 border-t border-navy-900/10">
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold-500"></i>
+                                <span>Desmonte, despalme y nivelación de terrenos</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold-500"></i>
+                                <span>Formación de terraplenes y acarreo de materiales</span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2: Caminos y Pavimentación -->
+                <article data-category="terracerias-caminos" class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-navy-900/10 flex flex-col">
+                    <div class="relative h-52 overflow-hidden bg-navy-900">
+                        <img src="https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=900&q=80" 
+                             alt="Construcción y rehabilitación de caminos y pavimentación"
+                             onerror="this.src='https://placehold.co/800x450/0F2342/D4AF37?text=Caminos+y+Pavimentacion'"
+                             class="w-full h-full object-cover opacity-90">
+                        <div class="absolute top-4 left-4 w-11 h-11 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center shadow-md">
+                            <i class="fa-solid fa-road text-lg"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-7 flex-1 flex flex-col">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-600 mb-1.5">Terracerías y Caminos</span>
+                        <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
+                            Caminos, Vialidades y Pavimentación
+                        </h3>
+                        <p class="text-navy-900/75 text-sm leading-relaxed mb-5">
+                            Construcción, rehabilitación y conservación de caminos rurales, accesos operativos y vialidades urbanas con bases estables y superficies durables.
+                        </p>
+                        <ul class="space-y-2 text-sm text-navy-900/85 mt-auto pt-4 border-t border-navy-900/10">
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold-500"></i>
+                                <span>Pavimentación asfáltica y de concreto hidráulico</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold-500"></i>
+                                <span>Bases hidráulicas, guarniciones y rehabilitación vial</span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3: Maquinaria Pesada -->
+                <article data-category="maquinaria-pesada" class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-navy-900/10 flex flex-col">
+                    <div class="relative h-52 overflow-hidden bg-navy-900">
+                        <img src="https://images.unsplash.com/photo-1579412690850-bd41cd0af397?auto=format&fit=crop&w=900&q=80" 
+                             alt="Maquinaria pesada en operación"
+                             onerror="this.src='https://placehold.co/800x450/0F2342/D4AF37?text=Maquinaria+Pesada'"
+                             class="w-full h-full object-cover opacity-90">
+                        <div class="absolute top-4 left-4 w-11 h-11 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center shadow-md">
+                            <i class="fa-solid fa-truck-monster text-lg"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-7 flex-1 flex flex-col">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-600 mb-1.5">Maquinaria Pesada</span>
+                        <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
+                            Operación y Renta de Maquinaria Pesada
+                        </h3>
+                        <p class="text-navy-900/75 text-sm leading-relaxed mb-5">
+                            Disponibilidad de equipo pesado operado por personal calificado con mantenimiento preventivo para dar continuidad a tus frentes de obra.
+                        </p>
+                        <ul class="space-y-2 text-sm text-navy-900/85 mt-auto pt-4 border-t border-navy-900/10">
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold-500"></i>
+                                <span>Excavadoras, tractores, motoniveladoras y compactadores</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold-500"></i>
+                                <span>Cargadores frontales, retroexcavadoras y camiones de volteo</span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 4: Obra Civil y Urbanización -->
+                <article data-category="obra-civil" class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-navy-900/10 flex flex-col md:col-span-2 lg:col-span-3">
+                    <div class="grid grid-cols-1 md:grid-cols-12">
+                        <div class="md:col-span-4 relative h-56 md:h-auto overflow-hidden bg-navy-900">
+                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" 
+                                 alt="Obra civil e infraestructura hidráulica y urbana"
+                                 onerror="this.src='https://placehold.co/800x450/0F2342/D4AF37?text=Obra+Civil'"
+                                 class="w-full h-full object-cover opacity-90">
+                            <div class="absolute top-4 left-4 w-11 h-11 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center shadow-md">
+                                <i class="fa-solid fa-city text-lg"></i>
+                            </div>
+                        </div>
+                        <div class="md:col-span-8 p-6 sm:p-8 flex flex-col justify-center">
+                            <span class="text-xs font-bold uppercase tracking-wider text-gold-600 mb-1.5">Obra Civil</span>
+                            <h3 class="font-display font-bold text-xl sm:text-2xl text-navy-900 mb-3">
+                                Obra Civil, Drenaje e Infraestructura Complementaria
+                            </h3>
+                            <p class="text-navy-900/75 text-sm sm:text-base leading-relaxed mb-5">
+                                Desarrollo de obras civiles para urbanización, conducción pluvial y alcantarillado, así como estructuras complementarias requeridas en proyectos de infraestructura regional.
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-navy-900/85 pt-4 border-t border-navy-900/10">
+                                <div class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-gold-500"></i>
+                                    <span>Drenaje pluvial, sanitario y redes de agua potable</span>
+                                </div>
+                                <div class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-gold-500"></i>
+                                    <span>Obras de drenaje vial, muros y urbanización general</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. SECCIÓN DE RESPALDO Y CAPACIDAD OPERATIVA
+    ====================================================================== -->
+    <section id="respaldo" class="py-20 lg:py-28 bg-navy-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14">
+                <div class="inline-flex items-center gap-2 text-gold-400 font-bold text-sm uppercase tracking-wider mb-3">
+                    <span class="w-8 h-0.5 bg-gold-500"></span>
+                    <span>Respaldo y Capacidad Operativa</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white leading-tight mb-4">
+                    Indicadores clave y compromisos operativos en cada proyecto
+                </h2>
+                <p class="text-white/80 text-base sm:text-lg">
+                    Nuestra operación está orientada a ofrecer continuidad, cumplimiento normativo y soporte técnico en campo.
+                </p>
+            </div>
+
+            <!-- Indicadores Clave -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="p-6 rounded-2xl bg-navy-800/90 border border-gold-500/30">
+                    <p class="font-display font-extrabold text-3xl text-gold-400 mb-1">100%</p>
+                    <p class="font-bold text-white text-sm mb-1">Apego a Normativa SSOMA</p>
+                    <p class="text-xs text-white/75 leading-relaxed">Control de riesgos, prevención de incidentes y respeto ambiental en obra.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-navy-800/90 border border-gold-500/30">
+                    <p class="font-display font-extrabold text-3xl text-gold-400 mb-1">24/7</p>
+                    <p class="font-bold text-white text-sm mb-1">Disponibilidad Operativa</p>
+                    <p class="text-xs text-white/75 leading-relaxed">Coordinación logística y soporte mecánico para mantener el ritmo de avance.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-navy-800/90 border border-gold-500/30">
+                    <p class="font-display font-extrabold text-3xl text-gold-400 mb-1">Sureste</p>
+                    <p class="font-bold text-white text-sm mb-1">Alcance Regional</p>
+                    <p class="text-xs text-white/75 leading-relaxed">Movilización desde Huimanguillo, Tabasco hacia proyectos en la región.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-navy-800/90 border border-gold-500/30">
+                    <p class="font-display font-extrabold text-3xl text-gold-400 mb-1">Calidad</p>
+                    <p class="font-bold text-white text-sm mb-1">Supervisión Técnica</p>
+                    <p class="text-xs text-white/75 leading-relaxed">Seguimiento continuo de volúmenes, compactación y acabados de ingeniería.</p>
+                </div>
+            </div>
+
+            <!-- Compromisos Operativos -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl bg-navy-950/70 border border-white/15 flex items-start gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-clipboard-check text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-bold text-base text-white mb-1">Cumplimiento de Alcances</h3>
+                        <p class="text-sm text-white/75">Ejecución alineada a planos, especificaciones técnicas y programas de trabajo establecidos.</p>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-navy-950/70 border border-white/15 flex items-start gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-gears text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-bold text-base text-white mb-1">Operación Confiable de Equipo</h3>
+                        <p class="text-sm text-white/75">Maquinaria revisada periódicamente y operada con criterios de eficiencia y seguridad.</p>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-navy-950/70 border border-white/15 flex items-start gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-handshake text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-bold text-base text-white mb-1">Comunicación Directa</h3>
+                        <p class="text-sm text-white/75">Atención cercana y transparente desde la planeación hasta la entrega de cada frente de obra.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. SECCIÓN DE CONTACTO (UBICACIÓN, CORREO, TELÉFONO Y HORARIO)
+    ====================================================================== -->
+    <section id="contacto" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-flex items-center gap-2 text-gold-600 font-bold text-sm uppercase tracking-wider mb-3">
+                    <span class="w-6 h-0.5 bg-gold-500"></span>
+                    <span>Contacto</span>
+                    <span class="w-6 h-0.5 bg-gold-500"></span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mb-4">
+                    Información de Contacto y Ubicación
+                </h2>
+                <p class="text-navy-900/80 text-base sm:text-lg">
+                    Comunícate con <strong class="text-navy-900">LM GRUPO EMPRESARIAL Y CONSTRUCCIONES DEL SURESTE</strong> en Huimanguillo, Tabasco para atención a proyectos en el sureste de México.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Ubicación -->
+                <div class="p-7 rounded-2xl bg-navy-900 text-white border border-gold-500/30 shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-location-dot text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-gold-300 mb-2">Ubicación</h3>
+                    <p class="text-sm text-white leading-relaxed font-medium">
+                        Huimanguillo, Tabasco, México
+                    </p>
+                    <p class="text-xs text-white/75 mt-2">
+                        Cobertura regional en el sureste de México.
+                    </p>
+                </div>
+
+                <!-- Correo Electrónico -->
+                <div class="p-7 rounded-2xl bg-white text-navy-900 border border-navy-900/15 shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-envelope text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Correo Electrónico</h3>
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <a href="mailto:contacto@lmgrupoconstrucciones.com.mx" id="company-email" class="text-sm font-medium text-navy-900 hover:text-gold-600 break-all">
+                            contacto@lmgrupoconstrucciones.com.mx
+                        </a>
+                        <button type="button" onclick="copyEmail()" title="Copiar correo" class="p-1.5 rounded-lg bg-navy-900/10 hover:bg-gold-500 text-navy-900 hover:text-navy-950 transition-colors text-xs">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+                    <span id="copy-feedback" class="text-xs font-semibold text-gold-600 hidden block mt-2">¡Correo copiado!</span>
+                </div>
+
+                <!-- Teléfono -->
+                <div class="p-7 rounded-2xl bg-navy-900 text-white border border-gold-500/30 shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-phone text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-gold-300 mb-2">Teléfono</h3>
+                    <p class="text-sm text-white font-medium">
+                        +52 (917) 000-0000
+                    </p>
+                    <p class="text-xs text-white/75 mt-2">
+                        Línea directa de atención corporativa y de obra.
+                    </p>
+                </div>
+
+                <!-- Horario de Atención -->
+                <div class="p-7 rounded-2xl bg-white text-navy-900 border border-navy-900/15 shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-clock text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Horario de Atención</h3>
+                    <p class="text-sm text-navy-900 font-medium">
+                        Lun – Vie: 8:00 AM – 6:00 PM
+                    </p>
+                    <p class="text-sm text-navy-900/80 mt-1">
+                        Sábado: 8:00 AM – 2:00 PM
+                    </p>
+                    <p class="text-xs text-gold-600 font-semibold mt-2">
+                        Domingo: Cerrado
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         7. PIE DE PÁGINA (FOOTER AZUL, BLANCO Y DORADO)
+    ====================================================================== -->
+    <footer class="bg-navy-950 text-white/80 border-t border-gold-500/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                
+                <!-- Marca -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-gold-500 flex items-center justify-center text-navy-950 font-display font-extrabold text-lg">
+                            LM
+                        </div>
+                        <div>
+                            <p class="font-display font-extrabold text-white text-base leading-tight">
+                                LM GRUPO EMPRESARIAL
+                            </p>
+                            <p class="text-xs font-semibold text-gold-400 tracking-wider uppercase">
+                                Y CONSTRUCCIONES DEL SURESTE
+                            </p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-white/75 max-w-md leading-relaxed mb-4">
+                        Ingeniería civil, terracerías, caminos, pavimentación, maquinaria pesada y obra civil con base en Huimanguillo, Tabasco y cobertura en el sureste de México.
+                    </p>
+                    <p class="text-xs text-gold-400 font-medium">
+                        <i class="fa-solid fa-location-dot mr-1.5"></i>
+                        Huimanguillo, Tabasco, México
+                    </p>
+                </div>
+
+                <!-- Enlaces Rápidos -->
+                <div>
+                    <h4 class="font-display font-bold text-gold-400 text-sm uppercase tracking-wider mb-4">Navegación</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#inicio" class="hover:text-gold-400 transition-colors">Inicio</a></li>
+                        <li><a href="#nosotros" class="hover:text-gold-400 transition-colors">Nosotros</a></li>
+                        <li><a href="#servicios" class="hover:text-gold-400 transition-colors">Servicios</a></li>
+                        <li><a href="#respaldo" class="hover:text-gold-400 transition-colors">Respaldo</a></li>
+                        <li><a href="#contacto" class="hover:text-gold-400 transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Servicios -->
+                <div>
+                    <h4 class="font-display font-bold text-gold-400 text-sm uppercase tracking-wider mb-4">Servicios</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#servicios" class="hover:text-gold-400 transition-colors">Terracerías y Caminos</a></li>
+                        <li><a href="#servicios" class="hover:text-gold-400 transition-colors">Pavimentación Vial</a></li>
+                        <li><a href="#servicios" class="hover:text-gold-400 transition-colors">Maquinaria Pesada</a></li>
+                        <li><a href="#servicios" class="hover:text-gold-400 transition-colors">Obra Civil</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/65">
+                <p>
+                    &copy; <span id="current-year"></span> LM GRUPO EMPRESARIAL Y CONSTRUCCIONES DEL SURESTE. Todos los derechos reservados.
+                </p>
+                <p class="text-gold-400/90">
+                    Huimanguillo, Tabasco &bull; Sureste de México
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         SCRIPTs DE INTERACTIVIDAD
+    ====================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Año actual en el footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 1. Menú Móvil Responsivo
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenu.classList.remove('hidden');
+                    menuIcon.classList.remove('fa-bars');
+                    menuIcon.classList.add('fa-xmark');
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    menuIcon.classList.remove('fa-xmark');
+                    menuIcon.classList.add('fa-bars');
+                }
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    menuIcon.classList.remove('fa-xmark');
+                    menuIcon.classList.add('fa-bars');
+                });
+            });
+
+            // 2. Filtro Interactivo de Servicios
+            const filterBtns = document.querySelectorAll('.service-filter-btn');
+            const serviceCards = document.querySelectorAll('.service-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-navy-900', 'text-white', 'shadow-md');
+                        b.classList.add('bg-white', 'text-navy-900', 'border', 'border-navy-900/15');
+                    });
+                    btn.classList.remove('bg-white', 'text-navy-900', 'border', 'border-navy-900/15');
+                    btn.classList.add('bg-navy-900', 'text-white', 'shadow-md');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    serviceCards.forEach(card => {
+                        if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        });
+
+        // Copiar correo al portapapeles
+        function copyEmail() {
+            const emailText = document.getElementById('company-email').textContent.trim();
+            const tempInput = document.createElement('input');
+            tempInput.value = emailText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const feedback = document.getElementById('copy-feedback');
+            feedback.classList.remove('hidden');
+            setTimeout(() => {
+                feedback.classList.add('hidden');
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
