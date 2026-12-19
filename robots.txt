@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lm-grupo-empresarial-y-construcciones.onrender.com/sitemap.xml
