@@ -4,10 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="logo-lm.png">
+    <link rel="apple-touch-icon" href="logo-lm.png">
+    <link rel="canonical" href="https://lm-grupo-empresarial-y-construcciones.onrender.com/">
+    <meta name="description" content="LM GRUPO EMPRESARIAL Y CONSTRUCCIONES DEL SURESTE: Ingeniería civil, terracerías, caminos, pavimentación, maquinaria pesada y obra civil en Huimanguillo, Tabasco y el sureste de México.">
     <title>LM GRUPO EMPRESARIAL Y CONSTRUCCIONES DEL SURESTE | Ingeniería Civil e Infraestructura</title>
     
     <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
     
     <!-- Google Fonts: Inter y Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -719,18 +722,26 @@
         // Copiar correo al portapapeles
         function copyEmail() {
             const emailText = document.getElementById('company-email').textContent.trim();
+            const feedback = document.getElementById('copy-feedback');
+            const showFeedback = () => {
+                feedback.classList.remove('hidden');
+                setTimeout(() => feedback.classList.add('hidden'), 2500);
+            };
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(emailText).then(showFeedback).catch(() => fallbackCopy(emailText, showFeedback));
+            } else {
+                fallbackCopy(emailText, showFeedback);
+            }
+        }
+
+        function fallbackCopy(text, onDone) {
             const tempInput = document.createElement('input');
-            tempInput.value = emailText;
+            tempInput.value = text;
             document.body.appendChild(tempInput);
             tempInput.select();
             document.execCommand('copy');
             document.body.removeChild(tempInput);
-
-            const feedback = document.getElementById('copy-feedback');
-            feedback.classList.remove('hidden');
-            setTimeout(() => {
-                feedback.classList.add('hidden');
-            }, 2500);
+            onDone();
         }
     </script>
 </body>
